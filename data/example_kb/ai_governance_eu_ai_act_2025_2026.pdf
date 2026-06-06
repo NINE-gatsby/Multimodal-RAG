@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1788 >>
+stream
+BT
+/F2 16 Tf 54 744 Td (AI Governance 2025-2026: EU AI Act and GPAI Obligations) Tj
+/F1 10 Tf 54 729 Td (Knowledge-base sample document, as of 2026-06-06) Tj
+/F1 10 Tf 54 714 Td () Tj
+/F2 12 Tf 54 699 Td (EXECUTIVE SUMMARY) Tj
+/F1 10 Tf 54 684 Td (AI governance has become an implementation topic. The EU AI Act introduced phased) Tj
+/F1 10 Tf 54 669 Td (obligations for AI systems and general-purpose AI model providers. From August 2025, GPAI-) Tj
+/F1 10 Tf 54 654 Td (related transparency, copyright, and safety obligations became a key compliance focus in) Tj
+/F1 10 Tf 54 639 Td (Europe.) Tj
+/F1 10 Tf 54 624 Td () Tj
+/F2 12 Tf 54 609 Td (COMPLIANCE THEMES) Tj
+/F1 10 Tf 54 594 Td (Organizations using or building AI systems should document model providers, data sources,) Tj
+/F1 10 Tf 54 579 Td (intended use, human oversight, output monitoring, and risk controls. For high-impact) Tj
+/F1 10 Tf 54 564 Td (deployments, auditability and incident response become part of the product design.) Tj
+/F1 10 Tf 54 549 Td () Tj
+/F2 12 Tf 54 534 Td (ENTERPRISE TREND) Tj
+/F1 10 Tf 54 519 Td (Companies are building AI governance offices, model registries, approval workflows, and) Tj
+/F1 10 Tf 54 504 Td (evaluation records. This mirrors security and privacy programs: policy alone is not enough;) Tj
+/F1 10 Tf 54 489 Td (teams need repeatable evidence and operational controls.) Tj
+/F1 10 Tf 54 474 Td () Tj
+/F2 12 Tf 54 459 Td (RAG IMPLICATIONS) Tj
+/F1 10 Tf 54 444 Td (RAG systems help governance by preserving citations, separating private knowledge from model) Tj
+/F1 10 Tf 54 429 Td (weights, and making retrieved evidence visible. However, they still need access control,) Tj
+/F1 10 Tf 54 414 Td (logging, data retention rules, and evaluation datasets.) Tj
+/F1 10 Tf 54 399 Td () Tj
+ET
+endstream
+endobj
+xref
+0 5
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000354 00000 n 
+trailer
+<< /Size 5 /Root 1 0 R >>
+startxref
+2194
+%%EOF

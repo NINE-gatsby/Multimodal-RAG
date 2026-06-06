@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1935 >>
+stream
+BT
+/F2 16 Tf 54 744 Td (AI Industry Brief 2026: Multimodal Models and Agentic Workflows) Tj
+/F1 10 Tf 54 729 Td (Knowledge-base sample document, as of 2026-06-06) Tj
+/F1 10 Tf 54 714 Td () Tj
+/F2 12 Tf 54 699 Td (EXECUTIVE SUMMARY) Tj
+/F1 10 Tf 54 684 Td (Recent AI development is moving from chat-only assistants toward multimodal systems that) Tj
+/F1 10 Tf 54 669 Td (combine text, image, audio, video, code, tool use, and retrieval. Enterprises increasingly) Tj
+/F1 10 Tf 54 654 Td (evaluate agentic AI as workflow automation that can plan, call tools, inspect results, and) Tj
+/F1 10 Tf 54 639 Td (escalate uncertain cases to humans.) Tj
+/F1 10 Tf 54 624 Td () Tj
+/F2 12 Tf 54 609 Td (MULTIMODAL DIRECTION) Tj
+/F1 10 Tf 54 594 Td (The practical value of multimodal AI is strongest when models can read charts, screenshots,) Tj
+/F1 10 Tf 54 579 Td (documents, tables, and images in the same workflow. For a RAG system, this means the) Tj
+/F1 10 Tf 54 564 Td (knowledge base should include PDF reports, Markdown notes, plain text logs, and OCR-friendly) Tj
+/F1 10 Tf 54 549 Td (image evidence.) Tj
+/F1 10 Tf 54 534 Td () Tj
+/F2 12 Tf 54 519 Td (AGENT ADOPTION) Tj
+/F1 10 Tf 54 504 Td (2025 industry surveys reported broad experimentation with generative AI and growing) Tj
+/F1 10 Tf 54 489 Td (deployment of AI agents. The gap is no longer only model quality. Integration, governance,) Tj
+/F1 10 Tf 54 474 Td (evaluation, observability, and data access are the bottlenecks for scaled adoption.) Tj
+/F1 10 Tf 54 459 Td () Tj
+/F2 12 Tf 54 444 Td (RAG IMPLICATIONS) Tj
+/F1 10 Tf 54 429 Td (A production RAG stack should track source files, chunk ids, retrieval scores, and) Tj
+/F1 10 Tf 54 414 Td (evaluation data. Good evaluation questions should cover factual answers, stale facts, cross-) Tj
+/F1 10 Tf 54 399 Td (document synthesis, and cases where the system must say it cannot determine the answer.) Tj
+/F1 10 Tf 54 384 Td () Tj
+ET
+endstream
+endobj
+xref
+0 5
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000354 00000 n 
+trailer
+<< /Size 5 /Root 1 0 R >>
+startxref
+2341
+%%EOF
